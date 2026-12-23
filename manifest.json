@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Skistar-map",
+  "version": "1.3.0",
+  "description": "Visar valt boende och andra lediga boenden i närheten på en karta på SkiStars bokningssida.",
+  "icons": { "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.skistar.com/*", "https://skistar.com/*"],
+      "include_globs": ["*/Catalog2*", "*/catalog2*"],
+      "js": ["vendor/leaflet/leaflet.js", "src/data.js", "src/map.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["vendor/leaflet/leaflet.css", "src/map.css"],
+      "matches": ["https://www.skistar.com/*", "https://skistar.com/*"]
+    }
+  ]
+}
