@@ -51,3 +51,10 @@ Kartbilderna kommer från OpenStreetMap, som därför ser vilket kartområde du 
 ## Testa
 
 `node test/data.test.js` kontrollerar tolkningen av sökresultatet. Leaflet 1.9.4 ligger i `vendor/leaflet`.
+
+## Licens
+
+[MIT](LICENSE). Du får använda, ändra, utveckla och sprida tillägget fritt, så länge upphovsraden med länken
+till originalet och licenstexten följer med.
+
+Leaflet i `vendor/leaflet` har en egen licens, BSD 2-Clause. Den finns i `vendor/leaflet/LICENSE`.
